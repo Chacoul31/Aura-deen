@@ -1,11 +1,11 @@
-const CACHE_NAME = 'aura-deen-v1';
+const CACHE_NAME = 'aura-deen-v5';
 
 // Coquille de l'app + données texte : mises en cache dès l'installation
 const PRECACHE_ASSETS = [
   './',
   './dev.html',
   './index.html',
-  './devnull.html',
+  './old.html',
   './manifest.json',
   './data/chapter.json',
   './data/quran.json',
